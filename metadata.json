@@ -1,0 +1,5 @@
+{
+  "name": "Nexus FormGenius",
+  "description": "A web-based dashboard and playground for the FormGenius AI autofill system. Create personas via conversational AI and test intelligent form filling.",
+  "requestFramePermissions": []
+}
